@@ -67,11 +67,6 @@
 <div align="center">
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=anuragtiwari-stacks&theme=github-compact&hide_border=true" />
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/anuragtiwari-stacks/anuragtiwari-stacks/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
-
 </div>
 
 ## ✨ Thanks for Visiting!
