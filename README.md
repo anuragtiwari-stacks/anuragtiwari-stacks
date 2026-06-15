@@ -70,21 +70,9 @@
 
 <br><br>
 
-<h3>🔵 Blue Professional</h3>
-<img src="https://raw.githubusercontent.com/anuragtiwari-stacks/anuragtiwari-stacks/output/snake-blue.svg" />
-
-<h3>🔷 Cyan Modern</h3>
-<img src="https://raw.githubusercontent.com/anuragtiwari-stacks/anuragtiwari-stacks/output/snake-cyan.svg" />
-
-<h3>🟣 Purple Neon</h3>
-<img src="https://raw.githubusercontent.com/anuragtiwari-stacks/anuragtiwari-stacks/output/snake-purple.svg" />
-
-<h3>⚫ Dark Classic</h3>
-<img src="https://raw.githubusercontent.com/anuragtiwari-stacks/anuragtiwari-stacks/output/snake-dark.svg" />
-
-<h3>⚪ Light Theme</h3>
-<img src="https://raw.githubusercontent.com/anuragtiwari-stacks/anuragtiwari-stacks/output/snake-light.svg" />
+<img src="https://raw.githubusercontent.com/anuragtiwari-stacks/anuragtiwari-stacks/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
 
 </div>
-## ✨ Thanks for Visiting!  
+
+## ✨ Thanks for Visiting!
 <p align="center">💙 Have a great day — Keep Coding! 💙</p>
