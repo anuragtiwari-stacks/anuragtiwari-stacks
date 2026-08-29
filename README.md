@@ -61,13 +61,15 @@
 </p>
 
 ---
-
+<!--
 # 📊 GitHub Contributions
 
 <div align="center">
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=anuragtiwari-stacks&theme=github-compact&hide_border=true" />
+
 </div>
+-->
 
 ## ✨ Thanks for Visiting!
 <p align="center">💙 Have a great day — Keep Coding! 💙</p>
